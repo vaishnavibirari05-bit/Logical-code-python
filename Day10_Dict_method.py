@@ -1,5 +1,5 @@
 
-# # 1. keys() - Display all keys
+# 1. keys() - Display all keys
 
 # student = {
 #     "name": "Vaishnavi",
@@ -21,7 +21,7 @@
 # print(student.values())
 
 
-# # 3. items() - Display keys and values
+# 3. items() - Display keys and values
 
 # student = {
 #     "name": "Vaishnavi",
@@ -44,7 +44,7 @@
 # print(student)
 
 
-# # 5. pop() - Remove an item
+# 5. pop() - Remove an item
 
 # student = {
 #     "name": "Vaishnavi",
