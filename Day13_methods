@@ -320,30 +320,3 @@
 # words = text.split()
 # longest = max(words, key=len)
 # print("40. Longest Word:", longest)
-
-
-# # 41. Tuple Maximum and Minimum
-# numbers = (10, 50, 20, 5, 30)
-# print("41. Maximum:", max(numbers))
-# print("41. Minimum:", min(numbers))
-
-
-# # 42. Tuple Sum
-# numbers = (10, 20, 30, 40)
-# print("42. Tuple Sum:", sum(numbers))
-
-
-# # 43. Count Tuple Element
-# numbers = (1, 2, 2, 3, 2, 4)
-# print("43. Count:", numbers.count(2))
-
-
-# # 44. Find Tuple Index
-# numbers = (10, 20, 30, 40)
-# print("44. Index:", numbers.index(30))
-
-
-# # 45. Convert List into Tuple
-# numbers = [1, 2, 3, 4]
-# result = tuple(numbers)
-# print("45. Tuple:", result)
