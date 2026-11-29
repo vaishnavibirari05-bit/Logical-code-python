@@ -144,29 +144,3 @@
 
 # c1 = Car(name, rent)
 # c1.calculate_rent(days)
-
-
-
-# Create a Laptop class with a no-argument constructor.
-
-# Initialize the following values inside the constructor:
-# - Brand = Dell
-# - RAM = 16GB
-# - Price = 55000
-#    Create a method to display laptop details.
-
-# class Laptop:
-#     def __init__(self):
-#         self.brand = "Dell"
-#         self.ram = "16GB"
-#         self.price = 55000
-
-#     def display(self):
-#         print("Laptop Details")
-#         print("Brand",self.brand)
-#         print("RAM",self.ram)
-#         print("Price",self.price)
-
-
-# l1 = Laptop()
-# l1.display()
