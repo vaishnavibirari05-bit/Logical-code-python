@@ -145,12 +145,3 @@
 # print(a.issuperset(b))
 
 
-# # 20. Find Common Elements in Three Sets
-
-# a = {10, 20, 30, 40}
-# b = {20, 30, 50, 60}
-# c = {20, 30, 70, 80}
-
-# result = a.intersection(b, c)
-
-# print("Common Elements:", result)
