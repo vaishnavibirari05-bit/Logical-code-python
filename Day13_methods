@@ -282,41 +282,8 @@
 # print("34. Consonants:", count)
 
 
-# # 35. Count Words in String
+# 35. Count Words in String
 # text = "Python is easy to learn"
 # print("35. Word Count:", len(text.split()))
 
 
-# # 36. Count Uppercase and Lowercase
-# text = "PyThOn"
-# upper = 0
-# lower = 0
-# for ch in text:
-#     if ch.isupper():
-#         upper += 1
-#     elif ch.islower():
-#         lower += 1
-# print("36. Uppercase:", upper, "Lowercase:", lower)
-
-
-# # 37. Remove Spaces from String
-# text = "Python is very easy"
-# print("37. Without Spaces:", text.replace(" ", ""))
-
-
-# # 38. Find Character Frequency
-# text = "banana"
-# char = "a"
-# print("38. Frequency:", text.count(char))
-
-
-# # 39. Replace a Word
-# text = "I like Java"
-# print("39. Updated:", text.replace("Java", "Python"))
-
-
-# # 40. Find Longest Word
-# text = "Python programming is interesting"
-# words = text.split()
-# longest = max(words, key=len)
-# print("40. Longest Word:", longest)
