@@ -1,137 +1,200 @@
-# # Python Knowledge with Code
 
-# ## 1. Swap Two Numbers
+# 1. Prime Number
 
-# **Definition:** Swapping means exchanging the values of two variables.
+num = int(input("Enter a number: "))
 
-# ```python
-# a = 10
-# b = 20
+if num > 1:
+    for i in range(2, num):
+        if num % i == 0:
+            print("Not Prime")
+            break
+    else:
+        print("Prime Number")
+else:
+    print("Not Prime")
 
-# a, b = b, a
 
-# print("a =", a)
-# print("b =", b)
-# ```
+# 2. Largest of Three Numbers
 
-# **Output:**
-# ```text
-# a = 20
-# b = 10
-# ```
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
 
-# ## 2. Even or Odd Number
+if a >= b and a >= c:
+    print("Largest:", a)
+elif b >= a and b >= c:
+    print("Largest:", b)
+else:
+    print("Largest:", c)
 
-# **Definition:** A number divisible by 2 is an even number. Otherwise, it is odd.
 
-# ```python
-# num = 12
+# 3. Palindrome Number
 
-# if num % 2 == 0:
-#     print("Even Number")
-# else:
-#     print("Odd Number")
-# ```
+num = int(input("Enter a number: "))
+temp = num
+rev = 0
 
-# **Output:**
-# ```text
-# Even Number
-# ```
+while num > 0:
+    rem = num % 10
+    rev = rev * 10 + rem
+    num = num // 10
 
-# ## 3. Reverse a String
+if temp == rev:
+    print("Palindrome Number")
+else:
+    print("Not Palindrome")
 
-# **Definition:** String slicing `[::-1]` reverses a string.
 
-# ```python
-# name = "Python"
+# 4. Armstrong Number
 
-# reverse = name[::-1]
+num = int(input("Enter a number: "))
+temp = num
+total = 0
+power = len(str(num))
 
-# print(reverse)
-# ```
+while num > 0:
+    rem = num % 10
+    total = total + rem ** power
+    num = num // 10
 
-# **Output:**
-# ```text
-# nohtyP
-# ```
+if temp == total:
+    print("Armstrong Number")
+else:
+    print("Not Armstrong Number")
 
-# ## 4. Find the Largest Number
 
-# **Definition:** The `max()` function returns the largest value from an iterable.
+# 5. Fibonacci Series
 
-# ```python
-# numbers = [10, 25, 5, 40, 15]
+n = int(input("Enter number of terms: "))
 
-# largest = max(numbers)
+a = 0
+b = 1
 
-# print("Largest:", largest)
-# ```
+for i in range(n):
+    print(a, end=" ")
+    c = a + b
+    a = b
+    b = c
 
-# **Output:**
-# ```text
-# Largest: 40
-# ```
 
-# ## 5. Count Vowels in a String
+# 6. Find Largest Element
 
-# **Definition:** Vowels are a, e, i, o, u. We can use a loop to count them.
+list1 = [10, 45, 20, 89, 32]
 
-# ```python
-# text = "Python Programming"
+largest = list1[0]
 
-# count = 0
+for i in list1:
+    if i > largest:
+        largest = i
 
-# for char in text.lower():
-#     if char in "aeiou":
-#         count += 1
+print("Largest Element:", largest)
 
-# print("Vowels:", count)
-# ```
 
-# **Output:**
-# ```text
-# Vowels: 4
-# ```
+# 7. Find Second Largest
 
-# ## 6. Important Python Built-in Functions
+list1 = [10, 45, 20, 89, 32]
 
-# | Function | Use |
-# |---|---|
-# | len() | Returns length |
-# | type() | Checks data type |
-# | id() | Returns object identity |
-# | max() | Finds maximum value |
-# | min() | Finds minimum value |
-# | sum() | Adds numbers |
-# | sorted() | Sorts elements |
-# | range() | Generates a number sequence |
-# | input() | Takes user input |
-# | print() | Displays output |
-# | abs() | Returns absolute value |
-# | round() | Rounds a number |
+largest = list1[0]
+second = None
 
-# ## 7. Difference Between is and ==
+for i in list1:
+    if i > largest:
+        second = largest
+        largest = i
+    elif i != largest and (second is None or i > second):
+        second = i
 
-# **== Operator:** Checks whether two values are equal.
+print("Second Largest:", second)
 
-# **is Operator:** Checks whether two variables refer to the same object.
 
-# ```python
-# a = [10, 20]
-# b = [10, 20]
+# 8. Remove Duplicates
 
-# print(a == b)
-# print(a is b)
-# ```
+list1 = [10, 20, 10, 30, 20, 40]
 
-# **Output:**
-# ```text
-# True
-# False
-# ```
+list2 = []
 
-# ## 8. Mutable vs Immutable
+for i in list1:
+    if i not in list2:
+        list2.append(i)
 
-# **Mutable:** Objects whose values can be changed after creation.
+print("After Removing Duplicates:", list2)
 
-# Examples
+
+# 9. Separate Even and Odd
+
+list1 = [10, 15, 20, 25, 30, 35]
+
+even = []
+odd = []
+
+for i in list1:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+
+# 10. Find Missing Number
+
+list1 = [1, 2, 3, 5, 6]
+
+n = 6
+
+total = n * (n + 1) // 2
+sum1 = 0
+
+for i in list1:
+    sum1 = sum1 + i
+
+missing = total - sum1
+
+print("Missing Number:", missing)
+
+
+# 11. Find Largest and Smallest in Tuple
+
+t = (45, 12, 89, 23, 5, 67)
+
+largest = t[0]
+smallest = t[0]
+
+for i in t:
+    if i > largest:
+        largest = i
+
+    if i < smallest:
+        smallest = i
+
+print("Largest:", largest)
+print("Smallest:", smallest)
+
+
+# 12. Count Element Occurrences
+
+t = (10, 20, 10, 30, 10, 40)
+
+search = int(input("Enter element to search: "))
+
+count = 0
+
+for i in t:
+    if i == search:
+        count = count + 1
+
+print("Occurrences:", count)
+
+
+# 13. Find Common Elements
+
+list1 = [10, 20, 30, 40]
+list2 = [30, 40, 50, 60]
+
+set1 = set(list1)
+set2 = set(list2)
+
+common = set1.intersection(set2)
+
+print("Common Elements:", common)
