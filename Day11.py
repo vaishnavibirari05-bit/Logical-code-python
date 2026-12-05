@@ -1,5 +1,5 @@
 
-# # 1. Check Even or Odd Number
+# 1. Check Even or Odd Number
 # num = int(input("Enter a number: "))
 
 # if num % 2 == 0:
@@ -8,7 +8,7 @@
 #     print("Odd Number")
 
 
-# # 2. Find Greatest of Three Numbers
+# 2. Find Greatest of Three Numbers
 # a = 10
 # b = 25
 # c = 15
@@ -60,7 +60,7 @@
 #     print("Not Palindrome")
 
 
-# # 6. Find Factorial of a Number
+# 6. Find Factorial of a Number
 # num = 5
 # fact = 1
 
