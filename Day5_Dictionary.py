@@ -262,10 +262,3 @@
 #     if key not in a:
 #         print(key)
 
-
-# # 40. Count frequency of characters
-# text = "programming"
-# frequency = {}
-# for i in text:
-#     frequency[i] = frequency.get(i, 0) + 1
-# print(frequency)
